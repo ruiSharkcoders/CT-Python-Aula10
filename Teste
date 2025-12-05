@@ -1,0 +1,19 @@
+def somar(x,y):
+    print(x+y) 
+def sub(x,y):
+    print(x-y) 
+
+escolha = int(input())
+
+while escolha != 0:
+
+    a = int(input())
+    b = int(input())
+
+    if escolha == 1:
+        somar(a,b)
+    if escolha == 2:
+        sub(a,b)
+
+    escolha = int(input())
+    
